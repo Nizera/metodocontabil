@@ -1,0 +1,10 @@
+{
+  "name": "metodo-contabil-site",
+  "version": "1.0.0",
+  "description": "Site Método Contábil - Reconstrução Premium",
+  "scripts": {
+    "dev": "npx serve . -p 8080 --no-clipboard",
+    "start": "npx serve . -p 8080 --no-clipboard"
+  },
+  "license": "UNLICENSED"
+}
